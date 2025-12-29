@@ -7,6 +7,8 @@
  * @param {string} input - строка для парсинга
  * @returns {{ count: number, sides: number, modifier: number } | null}
  */
+const { randomInt } = require('node:crypto');
+
 function parseDiceNotation(input) {
   const trimmed = input.trim().toLowerCase();
 
@@ -54,7 +56,7 @@ function parseDiceNotation(input) {
 function rollDice(count, sides) {
   const results = [];
   for (let i = 0; i < count; i++) {
-    results.push(Math.floor(Math.random() * sides) + 1);
+    results.push(randomInt(1, sides + 1));
   }
   return results;
 }
