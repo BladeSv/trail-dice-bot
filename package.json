@@ -1,0 +1,18 @@
+{
+  "name": "roll-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для бросков игровых кубиков (НРИ)",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js",
+    "build": "node scripts/build.js",
+    "start:prod": "node dist/bot.js"
+  },
+  "keywords": ["telegram", "bot", "dice", "rpg", "ttrpg"],
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
